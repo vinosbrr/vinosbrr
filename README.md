@@ -4,10 +4,11 @@ Hi, I’m a student at Universitas Terbuka in Information Systems. I have a stro
 
 Social
 ---
+[![Instagram](https://shields.io)](https://instagram.com/vinosbrr)
 
 Interesting
 ---
-🌐Network Infrastructure
+🌐Network Infrastructure 
 🖥️NOC | MikroTik | ISP
 
 
